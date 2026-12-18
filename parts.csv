@@ -1,0 +1,25 @@
+kind,name,price,watts,socket,ram,points,igpu
+cpu,Ryzen 5 5600G,11000,90,AM4,DDR4,6,yes
+cpu,Ryzen 5 5600,9000,90,AM4,DDR4,7,
+cpu,Ryzen 7 5700X,15500,90,AM4,DDR4,9,
+cpu,Ryzen 5 7600,18500,90,AM5,DDR5,10,yes
+cpu,Ryzen 7 7700,26000,90,AM5,DDR5,13,yes
+board,B550 mATX,8200,40,AM4,DDR4,0,
+board,B650 mATX,12800,45,AM5,DDR5,0,
+memory,16 GB dual channel DDR4,3200,10,,DDR4,3,
+memory,32 GB dual channel DDR4,6100,15,,DDR4,6,
+memory,16 GB dual channel DDR5,5000,10,,DDR5,3,
+memory,32 GB dual channel DDR5,9200,15,,DDR5,6,
+gpu,Integrated graphics,0,0,,,1,
+gpu,Radeon RX 6600,19500,140,,,6,
+gpu,GeForce RTX 4060,29000,120,,,9,
+gpu,GeForce RTX 4070,52000,210,,,14,
+ssd,500 GB NVMe,3000,7,,,2,
+ssd,1 TB NVMe,5100,8,,,4,
+ssd,2 TB NVMe,9800,10,,,6,
+psu,450 W PSU,3000,450,,,0,
+psu,550 W PSU,4200,550,,,0,
+psu,650 W PSU,5400,650,,,0,
+psu,750 W PSU,6900,750,,,0,
+case,Airflow mATX case with fans,3400,15,,,0,
+cooler,Dual socket tower cooler,1900,5,,,0,
